@@ -1,0 +1,51 @@
+"""Database models for Smart Prescription OCR."""
+
+from models.database import (
+    Base,
+    engine,
+    SessionLocal,
+    get_db,
+    init_db,
+    Prescription,
+    MedicationEntry,
+    DoctorInfo,
+    PatientInfo,
+    AuditLog,
+)
+from models.schemas import (
+    PrescriptionCreate,
+    PrescriptionResponse,
+    PrescriptionUpdate,
+    MedicationEntrySchema,
+    DoctorInfoSchema,
+    PatientInfoSchema,
+    AuditLogResponse,
+    ParseRequest,
+    ParseResponse,
+    HealthResponse,
+    ExportResponse,
+)
+
+__all__ = [
+    "Base",
+    "engine",
+    "SessionLocal",
+    "get_db",
+    "init_db",
+    "Prescription",
+    "MedicationEntry",
+    "DoctorInfo",
+    "PatientInfo",
+    "AuditLog",
+    "PrescriptionCreate",
+    "PrescriptionResponse",
+    "PrescriptionUpdate",
+    "MedicationEntrySchema",
+    "DoctorInfoSchema",
+    "PatientInfoSchema",
+    "AuditLogResponse",
+    "ParseRequest",
+    "ParseResponse",
+    "HealthResponse",
+    "ExportResponse",
+]
