@@ -1,0 +1,19 @@
+{
+    "prescriptions": [
+        {
+            "filename": "prescription_001.txt",
+            "status": "draft",
+            "raw_text": "Dr. Maria Santos, M.D.\nLicense: MD-45678\nSpecialization: Family Medicine\nClinic: Greenfield Family Health\nAddress: 123 Main Street, Suite 100\nPhone: (555) 123-4567\nEmail: dr.santos@greenfield.med\n\nPatient: John Anderson\nAge: 45 years\nGender: Male\nWeight: 82 kg\nAllergies: NKDA\nMRN: MR-2024-0001\n\nRx:\n1. Lisinopril 10mg PO QD for 30 days\n2. Metformin 500mg PO BID for 30 days\n3. Atorvastatin 20mg PO QHS for 30 days\n4. Aspirin 81mg PO QD\n\nNotes: Monitor blood pressure weekly. Recheck A1C in 3 months."
+        },
+        {
+            "filename": "prescription_002.txt",
+            "status": "draft",
+            "raw_text": "Dr. James Chen, M.D.\nLicense: MD-78901\nSpecialization: Pulmonology\nClinic: City Respiratory Center\nPhone: (555) 987-6543\n\nPatient: Emily Rodriguez\nAge: 34 years\nGender: Female\nWeight: 65 kg\nAllergies: Penicillin\nMRN: MR-2024-0015\n\nRx:\n1. Azithromycin 250mg PO QD for 5 days\n2. Albuterol 90mcg INH Q4H PRN\n3. Prednisone 20mg PO QD for 5 days\n4. Guaifenesin 600mg PO BID for 7 days\n\nNotes: If symptoms worsen, return to clinic immediately. Avoid triggers."
+        },
+        {
+            "filename": "prescription_003.txt",
+            "status": "approved",
+            "raw_text": "Dr. Patricia Williams, M.D.\nLicense: MD-33456\nSpecialization: Internal Medicine\nClinic: Sunset Medical Group\nAddress: 789 Sunset Blvd\nPhone: (555) 456-7890\nEmail: dr.williams@sunset.med\n\nPatient: Michael Thompson\nAge: 58 years\nGender: Male\nWeight: 95 kg\nAllergies: Sulfa drugs, Codeine\nMRN: MR-2024-0032\n\nRx:\n1. Amlodipine 5mg PO QD for 30 days\n2. Metoprolol 50mg PO BID for 30 days\n3. Hydrochlorothiazide 25mg PO QD for 30 days\n4. Omeprazole 20mg PO QD for 14 days\n5. Acetaminophen 500mg PO Q6H PRN for pain\n\nNotes: Avoid grapefruit with amlodipine. Check BP log at follow-up."
+        }
+    ]
+}
