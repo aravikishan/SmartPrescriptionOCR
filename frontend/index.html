@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Prescription OCR</title>
+    <link rel="stylesheet" href="/static/css/app.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#x1F4CB;</text></svg>">
+</head>
+<body>
+    <div id="app">
+        <nav class="navbar" id="navbar">
+            <div class="nav-brand">
+                <span class="nav-icon">&#x1F4CB;</span>
+                <span class="nav-title">Smart Prescription OCR</span>
+            </div>
+            <div class="nav-links">
+                <a href="#/" class="nav-link active" data-route="/">Dashboard</a>
+                <a href="#/upload" class="nav-link" data-route="/upload">Upload</a>
+                <a href="#/history" class="nav-link" data-route="/history">History</a>
+            </div>
+        </nav>
+        <main class="main-content" id="main-content">
+            <!-- SPA content rendered here -->
+        </main>
+        <footer class="footer">
+            <p>&copy; 2025 Smart Prescription OCR &mdash; Healthcare / MedTech</p>
+        </footer>
+    </div>
+
+    <!-- Toast notification container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
