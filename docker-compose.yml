@@ -1,0 +1,23 @@
+version: "3.9"
+
+services:
+  app:
+    build: .
+    container_name: smart-prescription-ocr
+    ports:
+      - "8026:8026"
+    environment:
+      - PRESCRIPTION_OCR_PORT=8026
+      - PRESCRIPTION_OCR_DEBUG=false
+    volumes:
+      - app-data:/app/instance
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8026/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  app-data:
